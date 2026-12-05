@@ -35,12 +35,12 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   synheart_core: ^0.13.0
-  synheart_wear: ^0.5.0
+  synheart_wear: ^0.5.1
   permission_handler: ^12.0.1
   just_audio: ^0.10.6
   just_audio_background: ^0.0.1-beta.17
   audio_service: ^0.18.19
-  sensors_plus: ^7.1.0
+  sensors_plus: ^7.1.1
   path_provider: ^2.1.6
 
 dev_dependencies:
